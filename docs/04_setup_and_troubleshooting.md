@@ -31,7 +31,6 @@ gspread
 
 ## 2. Environment Variables (`.env`)
 
-Create a `.env` file in the root directory with the following keys:
 
 ```env
 # 1. Telegram Bot (via @BotFather)
