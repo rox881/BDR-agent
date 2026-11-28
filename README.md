@@ -6,6 +6,26 @@ The agent discovers event and corporate decision-makers across 4 web channels, q
 
 ---
 
+**Outputs**
+
+Agent Interaction 
+
+![1795874589459](./image/readme/1795874589459.png)
+
+![1795874632947](./image/readme/1795874632947.png)
+
+Agent Finding results
+
+![1795874708762](./image/readme/1795874708762.png)
+
+BackGround API calls
+
+![1795874687492](./image/readme/1795874687492.png)
+
+Lead Contact Storing in google sheets
+
+![1795874807844](./image/readme/1795874807844.png)
+
 ## 🎥 Live Demo
 
 <p align="center">
